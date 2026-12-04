@@ -61,7 +61,7 @@ export const useAuthStore = defineStore('auth', () => {
         method: 'POST',
         body: { refresh_token: refreshToken.value },
       })
-      accessToken.value = data.access_token
+      accessToken.value = data.accessToken
       return true
     } catch (error) {
       if (error instanceof ApiError && error.status === 401) clear()
